@@ -1,0 +1,15 @@
+{
+  "name": "bitacora",
+  "description": "bitácora: que Claude Code recuerde cómo trabajas. Plugin en español.",
+  "owner": {
+    "name": "Edgar Yujra",
+    "url": "https://github.com/EdgarYujra"
+  },
+  "plugins": [
+    {
+      "name": "bitacora",
+      "source": "./",
+      "description": "Que Claude Code recuerde cómo trabajas: quién eres, lo que le corriges y dónde quedaron."
+    }
+  ]
+}

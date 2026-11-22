@@ -1,0 +1,19 @@
+{
+  "name": "bitacora",
+  "version": "0.1.0",
+  "description": "Que Claude Code recuerde cómo trabajas: quién eres, lo que le corriges y dónde quedaron.",
+  "author": {
+    "name": "Edgar Yujra",
+    "url": "https://github.com/EdgarYujra"
+  },
+  "homepage": "https://github.com/EdgarYujra/bitacora",
+  "repository": "https://github.com/EdgarYujra/bitacora",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "memoria",
+    "sesiones",
+    "español",
+    "segundo cerebro"
+  ]
+}
