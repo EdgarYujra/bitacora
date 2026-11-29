@@ -35,10 +35,17 @@ funciona solo.
 
 ## Instalar
 
-Necesitas [Claude Code](https://code.claude.com). Probado en macOS; en Linux debería funcionar
-igual y en Windows todavía no está probado.
+Necesitas [Claude Code](https://code.claude.com). Probado en macOS, en la app de escritorio y en la
+terminal; en Linux debería funcionar igual y en Windows todavía no está probado.
 
-Dentro de Claude Code, escribe estas dos líneas:
+**Desde la app de Claude** (pestaña Code), sin terminal:
+
+1. En la barra lateral, entra a **Plugins**.
+2. Elige **Agregar › Agregar marketplace › Agregar desde un repositorio**.
+3. Escribe `EdgarYujra/bitacora` y elige **Sincronizar**.
+4. Cuando aparezca bitácora, elige **Agregar a esta computadora**.
+
+**Desde la terminal**, dentro de Claude Code, escribe estas dos líneas:
 
 ```
 /plugin marketplace add EdgarYujra/bitacora
@@ -54,15 +61,16 @@ Después arma tu bitácora:
 Claude te hace unas cinco preguntas, una a la vez, te propone tus áreas y crea tu carpeta. Si ya
 tienes un `CLAUDE.md` o notas sueltas, los lee y los suma sin borrar ni mover nada.
 
-> En el camino aparecen dos avisos de Claude Code, en inglés: uno para crear un archivo de ajustes y
-> otro, la primera vez que abras la carpeta, para confirmar que confías en ella. Son para que tu
-> memoria quede a la vista en tu carpeta: elige **Yes**.
+> En el camino Claude Code puede pedirte confirmación: al agregar el plugin, la primera vez que
+> abras la carpeta y al crear el archivo de ajustes. Es para que tu memoria quede a la vista en tu
+> carpeta: dile que sí.
 
 ## Cómo se usa
 
 Un día normal tiene cuatro pasos:
 
-1. **Abre Claude desde tu carpeta.** `cd ~/Bitacora` y después `claude`. Claude ve tus últimas
+1. **Abre Claude desde tu carpeta.** En la app, elige el entorno de tu bitácora; en la terminal,
+   `cd ~/Bitacora` y después `claude`. Claude ve tus últimas
    sesiones con su tema, sin cargarlas.
 2. **Trabaja como siempre.** Si le corriges algo que debe valer siempre, te pregunta si lo guarda.
 3. **Al terminar, escribe `/bitacora:guardar`.** Te muestra el resumen antes de guardarlo.
@@ -81,7 +89,7 @@ Lo que hablas con Claude vive en tres capas, y cada una dura distinto:
 
 | Capa | Qué guarda | Cuánto dura | ¿Se carga sola al abrir? |
 |---|---|---|---|
-| La conversación | todo lo dicho, palabra por palabra | 30 días, después se borra | No |
+| La conversación | todo lo dicho, palabra por palabra | en la terminal, 30 días; en la app queda guardada | No |
 | Tus sesiones | el resumen de cada sesión | para siempre | Claude ve las últimas y lee la que pides |
 | Tu memoria | quién eres, cómo hablarte y lo que aprendió de tus correcciones | para siempre | Sí |
 

@@ -3,9 +3,9 @@
 ## Las tres capas
 
 **1. La conversación.** Todo lo que hablas con Claude Code queda guardado en tu computadora, palabra
-por palabra, y se borra solo a los 30 días (es el ajuste `cleanupPeriodDays`). Mientras exista,
-puedes volver a ella con `claude --continue` o `claude --resume`. Pero una sesión nueva no la lee
-por su cuenta.
+por palabra. En la terminal se borra sola a los 30 días (es el ajuste `cleanupPeriodDays`); las de la
+app de escritorio se conservan. Mientras exista, puedes volver a ella desde la lista de sesiones de
+la app, o con `claude --continue` o `claude --resume`. Pero una sesión nueva no la lee por su cuenta.
 
 **2. Tus sesiones.** Con `/bitacora:guardar`, el hilo de la conversación queda en un resumen corto
 dentro de su área: qué hicieron, qué decidieron, qué falta y por dónde retomar. No vence. Al abrir,

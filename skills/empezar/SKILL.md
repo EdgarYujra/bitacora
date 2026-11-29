@@ -89,8 +89,8 @@ online", "Tesis") o por tipo de tarea ("Contenido", "Ventas"). Pregunta si le ca
 
 Agrega al final, con estas palabras o parecidas:
 
-> Al crear el archivo de ajustes, Claude Code te va a pedir permiso (el aviso sale en inglés).
-> Es normal: ese archivo es solo para que tu memoria quede en esta carpeta. Elige **Yes**.
+> Al crear los archivos, Claude Code puede pedirte permiso. Es normal: el de ajustes es solo para
+> que tu memoria quede en esta carpeta. Dile que sí.
 
 ## Paso 5: créala
 
@@ -131,12 +131,13 @@ Con el sí:
 
 Respeta lo que pidió en la pregunta 3: si pidió corto, cuatro líneas como máximo.
 
-- **La conversación** se borra sola a los 30 días.
+- **La conversación** queda guardada, pero una sesión nueva no la lee. En la terminal, además, se
+  borra sola a los 30 días.
 - **Las sesiones** que guardas con `/bitacora:guardar` quedan para siempre. Al abrir, Claude ve las
   últimas con su tema; con «seguimos con <tema>» lee solo esa.
 - **La memoria** (`CLAUDE.md` y `memoria/`) vale en todas las sesiones.
-- **Abre Claude siempre desde tu carpeta Bitácora.** La primera vez Claude Code muestra un aviso en
-  inglés: pregunta si confías en la carpeta y avisa que cambia dónde se guarda la memoria. Es por tu
+- **Abre Claude siempre desde tu carpeta Bitácora** (en la app, elige siempre ese entorno). Si te
+  pregunta si confías en la carpeta o avisa que cambia dónde se guarda la memoria, es por tu
   bitácora: di que sí, es tuya.
 
 ## Paso 7: la prueba

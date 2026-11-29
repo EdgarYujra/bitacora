@@ -16,11 +16,15 @@ Sí. Claude Code trae `CLAUDE.md` y una memoria que escribe solo. bitácora usa 
 método: tus reglas por escrito, cada corrección con su porqué y un resumen al cerrar cada sesión.
 
 **¿Qué pasa con mis conversaciones?**
-Claude Code las borra a los 30 días. Lo que guardaste con `/bitacora:guardar` y tu memoria no se
-borran.
+En la terminal, Claude Code las borra a los 30 días; las de la app de escritorio se conservan. En
+los dos casos, una sesión nueva no las lee. Lo que guardaste con `/bitacora:guardar` y tu memoria no
+se borran.
 
 **¿Funciona en la app de escritorio de Claude?**
-<!-- TODO: probar en la pestaña Code de la app con una carpeta local y escribir el resultado. -->
+Sí. Probado el 29-nov-2026 en la pestaña Code, en macOS, de punta a punta: se instaló desde
+**Plugins › Agregar › Agregar marketplace › Agregar desde un repositorio**, corrió la entrevista,
+guardó una sesión con «guardar sesión» y la retomó en una sesión nueva con «seguimos con…». En la
+app, abrir Claude desde tu carpeta es elegir el entorno de tu bitácora.
 
 **¿Y en Cowork, ChatGPT o Gemini?**
 bitácora es para Claude Code. Cowork no lee la carpeta `~/.claude` de tu computadora. ChatGPT y

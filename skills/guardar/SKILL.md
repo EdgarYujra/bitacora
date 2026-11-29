@@ -5,8 +5,8 @@ description: Guarda la sesión de hoy en la bitácora. Úsala cuando la persona 
 
 # Guardar la sesión
 
-La conversación se borra sola a los 30 días. Este resumen queda para siempre, y al abrir Claude ve
-las últimas sesiones por su tema. Por eso importan el título y la carpeta.
+Una sesión nueva no lee las conversaciones anteriores, y en la terminal se borran solas a los 30
+días. Este resumen queda para siempre, y al abrir Claude ve las últimas sesiones por su tema. Por eso importan el título y la carpeta.
 
 ## 1. Encuentra la bitácora
 
@@ -51,7 +51,8 @@ Solo el hilo de esta conversación, sin inventar nada que no se haya dicho:
 - Fechas siempre absolutas: "mañana" se escribe como fecha.
 - Quita las secciones vacías.
 - Si lo que se hizo fue un texto que la persona se lleva (un correo, una explicación), guarda su
-  versión final en "Resultado": la conversación se borra a los 30 días y eso se perdería.
+  versión final en "Resultado": una sesión nueva no lee la conversación (y en la terminal se borra a
+  los 30 días), así que eso se perdería.
 
 - Si en la sesión se guardó una regla nueva, en "Lo que decidimos" basta con "regla nueva en
   `<archivo>`": no la copies.
